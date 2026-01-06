@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Server</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Book Management Server</h1>
+    
+    <div class="card">
+        <h2>Available Routes</h2>
+        <p><strong>GET /</strong> - This homepage</p>
+        <p><strong>POST /add-book</strong> - Add a new book</p>
+    </div>
+
+    <div class="card">
+        <h2>Add Book Example</h2>
+        <p>Send JSON to <strong>/addBook</strong>:</p>
+        <code>
+            {
+                "title": "Book Name",
+                "author": "Author Name"
+            }
+        </code>
+    </div>
+
+    <footer>
+        <p>Server running on port 3002</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "nodejs-wk3-ex",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Nelson",
+  "license": "MIT",
+  "scripts": {
+    "start":"nodemon"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.11"
+  }
+}
